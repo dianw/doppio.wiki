@@ -12,8 +12,8 @@ Point of Sales
 * Sales - Detail Item
 ![](https://github.com/dianw/doppio/blob/asset/asset/Penjualan%20-%20Detail.png)
 * Sales - Payment
-https://github.com/dianw/doppio/blob/asset/asset/Penjualan%20-%20%20Payment.png
+![](https://github.com/dianw/doppio/blob/asset/asset/Penjualan%20-%20%20Payment.png)
 * Close Store
-https://github.com/dianw/doppio/blob/asset/asset/Tutup%20Kas.png
+![](https://github.com/dianw/doppio/blob/asset/asset/Tutup%20Kas.png)
 * Inventory Tracking
 * Logout
