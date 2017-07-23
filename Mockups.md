@@ -17,3 +17,4 @@ Point of Sales
 ![](https://github.com/dianw/doppio/blob/asset/asset/Tutup%20Kas.png)
 * Inventory Tracking
 * Logout
+![](https://github.com/dianw/doppio/blob/asset/asset/Logout.png)
